@@ -1,6 +1,8 @@
 # ✈️ Aurora Wing — Arctic Night Rescue
 
-![make.fun](https://img.shields.io/badge/make.fun-flight--game-ffb84d) ![static](https://img.shields.io/badge/static-offline-51ff9e) ![canvas](https://img.shields.io/badge/canvas-1280%C3%97480-19c8ff)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Huntter12/flight-game-20261220/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Huntter12/flight-game-20261220/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 **Bounty:** [Make the best flight game](https://make.fun/bounty/best-flight-game-20261220-1200)
 
